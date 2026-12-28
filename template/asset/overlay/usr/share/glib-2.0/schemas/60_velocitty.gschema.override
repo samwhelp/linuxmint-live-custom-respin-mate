@@ -9,7 +9,7 @@
 ##
 
 
-[org/x/velocitty]
+[org.x.velocitty]
 color-scheme='dark'
 font='Monospace 14'
 use-system-font=false
